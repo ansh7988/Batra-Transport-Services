@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Self-hosted fonts (no Google Fonts dependency) ---------- */
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:200 800;font-display:swap;src:url('../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url('../assets/fonts/space-grotesk-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:swap;src:url('../assets/fonts/cormorant-garamond-latin-600-italic.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-display:swap;src:url('../assets/fonts/cormorant-garamond-latin-700-italic.woff2') format('woff2')}
+@font-face{font-family:'Alex Brush';font-style:normal;font-weight:400;font-display:swap;src:url('../assets/fonts/alex-brush-latin-400-normal.woff2') format('woff2')}
+
+/* ---------- Base ---------- */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#FBF9F4;color:#1E2621;overflow-x:hidden}
+.font-display{font-family:'Space Grotesk',system-ui,sans-serif}
+.font-serif-callout{font-family:'Cormorant Garamond',Georgia,serif}
+.font-script{font-family:'Alex Brush','Brush Script MT',cursive}
+
+/* Fixed header must never cover a heading after an anchor jump */
+section[id],div[id="contact"]{scroll-margin-top:6.5rem}
+#hero{scroll-margin-top:0}
+
+:focus-visible{outline:2px solid #C5A869;outline-offset:3px;border-radius:6px}
+.skip-link{position:absolute;left:1rem;top:-4rem;z-index:10000;background:#14241B;color:#E8D7B0;padding:.6rem 1rem;border-radius:.75rem;font-weight:700;font-size:.8rem;transition:top .2s}
+.skip-link:focus{top:1rem}
+
+/* ---------- Glass / glow ---------- */
+.card-glass-dark{background:rgba(20,36,27,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(197,168,105,.22)}
+.card-glass-light{background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(197,168,105,.25)}
+.gold-glow{box-shadow:0 4px 20px rgba(197,168,105,.25)}
+
+/* Photo slots: a good-looking forest backdrop shows if a remote photo fails */
+.photo-fallback{background:radial-gradient(120% 90% at 80% 10%,rgba(197,168,105,.22),transparent 60%),linear-gradient(135deg,#1A2E22,#0D1812)}
+
+/* ---------- Marquee (preserved design) ---------- */
+@keyframes smoothMarquee{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-50%,0,0)}}
+.marquee-track{display:flex;width:max-content;animation:smoothMarquee 26s linear infinite;will-change:transform}
+.marquee-track:hover{animation-play-state:paused}
+/* each set carries its own right padding so the -50% loop is perfectly seamless */
+.marquee-set{display:flex;align-items:center;gap:3rem;padding-right:3rem;flex-shrink:0}
+
+@keyframes subtleGoldPulse{0%,100%{text-shadow:0 0 12px rgba(232,215,176,.45),0 0 2px rgba(197,168,105,.7)}50%{text-shadow:0 0 24px rgba(232,215,176,.8),0 0 8px rgba(197,168,105,.95)}}
+.signature-pulse{animation:subtleGoldPulse 3.8s ease-in-out infinite}
+
+/* ---------- Intro overlay ---------- */
+@keyframes introBar{from{width:0}to{width:100%}}
+.intro-progress-bar{animation:introBar 2.1s ease-in-out forwards}
+/* CSS-only failsafe: even if JavaScript never runs, the overlay hides itself */
+@keyframes introFailsafe{to{opacity:0;visibility:hidden}}
+#bts-intro{transition:opacity .7s ease;animation:introFailsafe .6s ease 3.8s forwards}
+#bts-intro.is-leaving{opacity:0;pointer-events:none}
+.intro-seen #bts-intro{display:none}
+
+/* ---------- Intro: staggered text reveal (pure CSS, delays set per element via --d) ---------- */
+.rv-logo{animation:rvLogo .65s cubic-bezier(.22,.61,.36,1) var(--d,0s) both}
+.rv-title{display:flex;flex-wrap:wrap;justify-content:center;column-gap:.5em}
+.rv-mask{display:inline-block;overflow:hidden;padding:.12em .08em .2em;margin:-.12em -.08em -.2em}
+.rv-in{display:inline-block;animation:rvLine .7s cubic-bezier(.22,.61,.36,1) var(--d,0s) both}
+.rv-fade{animation:rvFade .6s cubic-bezier(.22,.61,.36,1) var(--d,0s) both}
+@keyframes rvLogo{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:none}}
+@keyframes rvLine{from{transform:translateY(115%)}to{transform:none}}
+@keyframes rvFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ---------- Custom cursor: dot + trailing ring (fine pointers only; enabled by JS) ---------- */
+.cursor-dot,.cursor-ring{display:none;position:fixed;left:0;top:0;pointer-events:none;border-radius:50%;opacity:0;will-change:transform;transition:opacity .25s ease}
+.has-fine-pointer .cursor-dot{display:block;width:6px;height:6px;margin:-3px 0 0 -3px;background:#C5A869;z-index:10001}
+.has-fine-pointer .cursor-ring{display:block;width:32px;height:32px;margin:-16px 0 0 -16px;border:1.5px solid rgba(197,168,105,.6);z-index:10000;transition:opacity .25s ease,background-color .25s ease,border-color .25s ease}
+.has-fine-pointer .cursor-visible .cursor-dot,.has-fine-pointer.cursor-visible .cursor-dot,.has-fine-pointer.cursor-visible .cursor-ring{opacity:1}
+.has-fine-pointer.cursor-active .cursor-ring{background-color:rgba(197,168,105,.12);border-color:rgba(197,168,105,.95)}
+.has-fine-pointer.cursor-field .cursor-dot,.has-fine-pointer.cursor-field .cursor-ring{opacity:0}
+.has-fine-pointer,.has-fine-pointer *{cursor:none!important}
+.has-fine-pointer input:not([type=radio]):not([type=checkbox]),.has-fine-pointer textarea,.has-fine-pointer select{cursor:auto!important}
+
+/* ---------- Form ---------- */
+.field{width:100%;min-height:3rem;background:#0D1812;color:#fff;border-radius:.75rem;border:1px solid rgba(197,168,105,.3);padding:.75rem 1rem;font-size:1rem;outline:none;color-scheme:dark}
+.field::placeholder{color:#78716c}
+.field:focus{border-color:#C5A869;box-shadow:0 0 0 1px #C5A869}
+.field[aria-invalid="true"]{border-color:#f0897f;box-shadow:0 0 0 1px #f0897f}
+.field-error{min-height:1rem;margin-top:.35rem;font-size:.75rem;color:#f4a79f}
+@media (min-width:640px){.field{font-size:.875rem}}
+
+/* ---------- 3D lift hover (Services + How It Works cards) ---------- */
+.lift-card{transition:transform .3s cubic-bezier(.22,.61,.36,1),box-shadow .3s cubic-bezier(.22,.61,.36,1),border-color .3s ease;backface-visibility:hidden}
+@media (hover:hover) and (pointer:fine){
+  .lift-card.lift-card:hover{transform:translateY(-10px) scale(1.02);border-color:rgba(197,168,105,.9);box-shadow:0 28px 50px -14px rgba(20,36,27,.28),0 12px 24px -10px rgba(20,36,27,.14),0 0 0 1px rgba(197,168,105,.25);will-change:transform}
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .signature-pulse,.intro-progress-bar{animation:none}
+  .intro-progress-bar{width:100%}
+  #bts-intro{transition:none;animation-duration:.01s;animation-delay:1.6s}
+  .animate-ping,.animate-pulse{animation:none}
+  .lift-card,.lift-card.lift-card:hover{transition:none;transform:none}
+  .rv-logo,.rv-in,.rv-fade{animation:none}
+  .marquee-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;row-gap:.5rem}
+  .marquee-set{flex-wrap:wrap;justify-content:center;padding-right:0;row-gap:.75rem}
+  .marquee-set[aria-hidden="true"]{display:none}
+}

@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Batra Transport Services (BTS) | Ludhiana · Pan-India Freight Logistics</title>
+<meta name="description" content="Dependable road freight transportation across India from Ludhiana, Punjab. Full Truck Load (FTL), Part Load (PTL) and industrial goods transport. Built on 21+ years of family experience in the transport industry. Your Cargo, Our Commitment."/>
+<meta name="theme-color" content="#0D1812"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314241B'/%3E%3Ctext x='32' y='40' font-family='Arial,sans-serif' font-size='24' font-weight='800' text-anchor='middle' fill='%23C5A869'%3EBTS%3C/text%3E%3C/svg%3E"/>
+<!-- Decide before first paint whether the intro was already seen in this tab (prevents a flash on reload) -->
+<script>
+(function () {
+  try {
+    var force = /[?&]intro=1/.test(location.search);
+    if (!force && sessionStorage.getItem('bts_intro_dismissed') === 'true') {
+      document.documentElement.classList.add('intro-seen');
+    }
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body class="selection:bg-brand-forest selection:text-brand-goldLight text-brand-charcoal bg-brand-ivory">
+<a class="skip-link" href="#about">Skip to content</a>
+
+<!-- ============ INTRO OVERLAY (part of this same page) ============ -->
+<div id="bts-intro" role="dialog" aria-label="Batra Transport Services introduction" class="fixed inset-0 z-[9999] bg-[#0c1410] flex flex-col items-center justify-center p-6 text-center select-none">
+  <div class="max-w-lg mx-auto flex flex-col items-center">
+    <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-br from-[#1b2f23] to-[#0a120d] border border-brand-gold/50 flex items-center justify-center font-display font-bold text-2xl sm:text-3xl text-brand-gold shadow-2xl mb-6 rv-logo" style="--d:.1s">BTS</div>
+    <div class="text-2xl sm:text-4xl font-display font-bold tracking-widest text-[#FBF9F4] uppercase mb-2 rv-title"><span class="rv-mask"><span class="rv-in" style="--d:.4s">Batra</span></span> <span class="rv-mask"><span class="rv-in" style="--d:.52s">Transport</span></span> <span class="rv-mask"><span class="rv-in" style="--d:.64s">Services</span></span></div>
+    <div class="text-[11px] sm:text-sm uppercase tracking-widest text-brand-gold/80 font-medium mb-5 rv-fade" style="--d:.85s">Ludhiana · Pan-India Road Freight Logistics</div>
+    <div class="rv-fade" style="--d:1.1s"><div class="font-script text-4xl sm:text-5xl text-brand-goldLight signature-pulse mb-8">Your Cargo, <span class="text-white">Our Commitment</span></div></div>
+    <div class="w-48 sm:w-64 h-[2px] bg-white/10 rounded-full overflow-hidden" aria-hidden="true">
+      <div class="h-full bg-gradient-to-r from-brand-goldDark via-brand-gold to-brand-goldLight intro-progress-bar"></div>
+    </div>
+    <span class="text-[10px] tracking-widest uppercase text-stone-400 mt-3 font-semibold rv-fade" style="--d:1.4s">21+ Years Experience</span>
+  </div>
+</div>
+
+<div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar">
+  <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-3 sm:pt-4 pb-2">
+    <div class="card-glass-dark rounded-2xl px-3 sm:px-5 py-3 flex items-center justify-between gap-2 border border-brand-gold/30 shadow-xl">
+      <a class="flex items-center gap-3 group min-w-0" href="#hero" aria-label="Batra Transport Services, back to top">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-forestLight to-brand-forestDeep flex items-center justify-center font-display font-bold text-brand-gold text-base tracking-wider border border-brand-gold/40 shadow-md group-hover:scale-105 transition-transform shrink-0">BTS</div>
+        <div class="min-w-0">
+          <div class="font-display font-bold text-[13px] leading-tight sm:text-lg xl:text-base 2xl:text-lg sm:whitespace-nowrap tracking-tight text-brand-ivory">BATRA TRANSPORT SERVICES</div>
+          <p class="hidden sm:block text-[11px] font-medium text-brand-gold/80 tracking-wider uppercase">Ludhiana · Pan-India Logistics</p>
+        </div>
+      </a>
+      <nav aria-label="Main" class="hidden xl:flex items-center gap-5 2xl:gap-7 text-[11px] 2xl:text-xs font-semibold uppercase tracking-wide text-stone-200 whitespace-nowrap mx-3">
+        <a class="hover:text-brand-gold transition-colors" href="#about">About BTS</a>
+        <a class="hover:text-brand-gold transition-colors" href="#why-choose-us">Why Choose Us</a>
+        <a class="hover:text-brand-gold transition-colors" href="#services">Services</a>
+        <a class="hover:text-brand-gold transition-colors" href="#process">How It Works</a>
+        <a class="hover:text-brand-gold transition-colors" href="#quote">Request Quote</a>
+        <a class="hover:text-brand-gold transition-colors" href="#contact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a class="hidden sm:inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white/5 hover:bg-brand-gold/20 text-brand-goldLight border border-brand-gold/30 transition-all" href="tel:+918288827818" title="Call +91 8288827818" aria-label="Call +91 8288827818">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+        </a>
+        <a class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition-all hover:scale-105" href="https://wa.me/918288827818?text=Hello%20Batra%20Transport%20Services%2C%20I%20have%20a%20goods%20freight%20requirement." rel="noopener noreferrer" target="_blank" title="WhatsApp +91 8288827818" aria-label="WhatsApp +91 8288827818">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        </a>
+        <a class="hidden sm:inline-flex items-center gap-1.5 px-3.5 2xl:px-4 min-h-[44px] rounded-xl bg-gradient-to-r from-brand-forestLight to-brand-forestDeep hover:from-brand-forest hover:to-stone-900 text-brand-goldLight text-xs font-bold uppercase tracking-wider border border-brand-gold/50 shadow-md transition-all hover:scale-[1.02]" href="#quote">
+          <span>Get a Quote</span>
+          <svg class="w-3.5 h-3.5 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+        </a>
+        <button type="button" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white/5 text-stone-200 border border-brand-gold/30 hover:bg-white/10">
+          <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile dropdown -->
+    <nav id="mobile-menu" aria-label="Mobile" class="hidden xl:hidden mt-2 p-3 card-glass-dark rounded-2xl border border-brand-gold/30 shadow-xl max-h-[calc(100vh-6rem)] overflow-y-auto text-xs uppercase tracking-wider font-semibold text-stone-200">
+      <a class="block px-3 py-3 rounded-lg hover:bg-white/5 hover:text-brand-gold transition-colors" href="#about">About BTS</a>
+      <a class="block px-3 py-3 rounded-lg hover:bg-white/5 hover:text-brand-gold transition-colors" href="#why-choose-us">Why Choose Us</a>
+      <a class="block px-3 py-3 rounded-lg hover:bg-white/5 hover:text-brand-gold transition-colors" href="#services">Services</a>
+      <a class="block px-3 py-3 rounded-lg hover:bg-white/5 hover:text-brand-gold transition-colors" href="#process">How It Works</a>
+      <a class="block px-3 py-3 rounded-lg hover:bg-white/5 hover:text-brand-gold transition-colors" href="#quote">Request Quote</a>
+      <a class="block px-3 py-3 rounded-lg hover:bg-white/5 hover:text-brand-gold transition-colors" href="#contact">Contact</a>
+      <div class="grid grid-cols-2 gap-2 pt-3 mt-2 border-t border-brand-gold/20 normal-case tracking-normal">
+        <a class="inline-flex items-center justify-center min-h-[44px] rounded-xl bg-white/5 border border-brand-gold/30 text-brand-goldLight whitespace-nowrap" href="tel:+918288827818">Call +91 8288827818</a>
+        <a class="inline-flex items-center justify-center min-h-[44px] rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300" href="https://wa.me/918288827818?text=Hello%20Batra%20Transport%20Services%2C%20I%20have%20a%20goods%20freight%20requirement." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="relative min-h-[92vh] min-h-[92svh] flex flex-col justify-between pt-28 pb-12 overflow-hidden bg-brand-forestDeep" id="hero">
+  <div class="absolute inset-0 z-0 photo-fallback">
+    <img data-fallback="hide" fetchpriority="high" referrerpolicy="no-referrer" alt="Heavy commercial cargo truck on a highway at twilight" class="w-full h-full object-cover object-[65%_center] sm:object-center brightness-[0.88] contrast-105" width="1600" height="900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFe33ddt_vceb6fWnoQzvGXYeI0eFWQKxwtSj0PDV8zT-MYMWZuygiQbWQSC8BRoIxSJEMW7O94CY2DHbMnVGKTNRROQqA5WwVV-YEpQJhfCdNk7g-iu_aRLnoEZNYthOmopTk-Su0M40Qqw2x0PCeLOzwx210kMNijWRKRlCCsRrW0UPo52e8aEDvw_BcumNjQ0II7Tb-f2H5Pr43co31ofxxCprH6VewM3Xl7pq66vOMtmAQOgys"/>
+    <div class="absolute inset-0 bg-gradient-to-t from-brand-forestDeep via-brand-forestDeep/75 to-brand-forestDeep/30"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-brand-forestDeep/95 via-brand-forestDeep/80 to-transparent"></div>
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-14 lg:pt-16 w-full">
+    <div class="max-w-3xl">
+      <div class="flex flex-wrap items-center gap-2.5 mb-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl sm:rounded-full bg-brand-forestLight/90 border border-brand-gold/40 backdrop-blur-md text-brand-goldLight text-[11px] sm:text-xs font-semibold tracking-wider uppercase shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-brand-gold animate-ping shrink-0"></span>
+          <span>Ludhiana, Punjab · Pan-India Road Freight</span>
+        </div>
+        <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl sm:rounded-full bg-brand-gold/20 border border-brand-gold/50 backdrop-blur-md text-brand-goldLight text-[11px] sm:text-xs font-bold tracking-wide shadow-sm">
+          <span class="font-display font-bold text-white">21+</span>
+          <span>Years of Transport Industry Experience</span>
+        </div>
+      </div>
+      <h1 class="text-[2rem] leading-[1.1] sm:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight uppercase mb-3">Batra Transport Services</h1>
+      <p class="text-xs sm:text-base font-semibold text-brand-goldLight/95 uppercase tracking-wide mb-6">
+        Full Truck Load <span class="text-brand-gold">·</span> Part Load <span class="text-brand-gold">·</span> Industrial Goods Transport
+      </p>
+      <div class="mb-8">
+        <p class="font-script text-[2.5rem] sm:text-5xl md:text-6xl text-brand-goldLight leading-tight signature-pulse tracking-wide">Your Cargo, <span class="text-white">Our Commitment</span></p>
+        <div class="h-0.5 w-40 bg-gradient-to-r from-brand-gold via-brand-goldLight to-transparent mt-2.5"></div>
+        <p class="text-sm text-stone-300 mt-3 max-w-xl font-normal leading-relaxed">Dependable road transportation arranged directly from 240, Industrial Area-A, Transport Nagar, Ludhiana, Punjab, India to manufacturing and trade hubs across India.</p>
+      </div>
+      <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3 sm:gap-4">
+        <a class="inline-flex items-center justify-center gap-2 px-7 min-h-[52px] rounded-xl bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-gold hover:to-brand-goldLight text-brand-forestDeep font-bold text-sm uppercase tracking-wider transition-all duration-200 shadow-xl gold-glow hover:-translate-y-0.5" href="#quote">
+          <span>Request a Quote</span>
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" fill-rule="evenodd"/></svg>
+        </a>
+        <a class="inline-flex items-center justify-center gap-2.5 px-6 min-h-[52px] rounded-xl bg-emerald-600/25 hover:bg-emerald-600/35 text-emerald-300 font-semibold text-sm border border-emerald-500/40 backdrop-blur-md transition-all hover:scale-[1.02]" href="https://wa.me/918288827818?text=Hello%20Batra%20Transport%20Services%2C%20I%20have%20a%20goods%20freight%20requirement." rel="noopener noreferrer" target="_blank">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg>
+          <span>WhatsApp Us</span>
+        </a>
+        <a class="inline-flex items-center justify-center gap-2 px-5 min-h-[52px] rounded-xl bg-brand-forestLight/85 hover:bg-brand-forestLight text-white font-semibold text-sm border border-brand-gold/30 hover:border-brand-gold/60 backdrop-blur-md transition-all whitespace-nowrap" href="tel:+918288827818">
+          <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+          <span>+91 8288827818</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 w-full">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 pt-6 border-t border-brand-gold/20">
+      <div class="flex items-center gap-4 bg-brand-forestLight/80 backdrop-blur-md p-4 rounded-xl border border-brand-gold/20 hover:border-brand-gold/50 transition-colors">
+        <div class="w-12 h-12 rounded-lg bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0 text-brand-gold">
+          <svg class="w-7 h-7 stroke-current" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a2 2 0 114 0m-4 0a2 2 0 10-4 0m10 0a2 2 0 114 0m-4 0h-3m3 0a2 2 0 10-4 0m-5-1H5m13-3h3l2 3v4a1 1 0 01-1 1h-2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+        </div>
+        <div><h2 class="text-sm font-bold text-white uppercase tracking-wide">Full Truck Load (FTL)</h2><p class="text-xs text-stone-300 mt-0.5">Dedicated vehicle capacity arranged for direct bulk consignments</p></div>
+      </div>
+      <div class="flex items-center gap-4 bg-brand-forestLight/80 backdrop-blur-md p-4 rounded-xl border border-brand-gold/20 hover:border-brand-gold/50 transition-colors">
+        <div class="w-12 h-12 rounded-lg bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0 text-brand-gold">
+          <svg class="w-7 h-7 stroke-current" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+        </div>
+        <div><h2 class="text-sm font-bold text-white uppercase tracking-wide">Part Load (PTL)</h2><p class="text-xs text-stone-300 mt-0.5">Consolidated freight options for partial cargo and regular dispatches</p></div>
+      </div>
+      <div class="flex items-center gap-4 bg-brand-forestLight/80 backdrop-blur-md p-4 rounded-xl border border-brand-gold/20 hover:border-brand-gold/50 transition-colors">
+        <div class="w-12 h-12 rounded-lg bg-brand-gold/15 border border-brand-gold/30 flex items-center justify-center shrink-0 text-brand-gold">
+          <svg class="w-7 h-7 stroke-current" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+        </div>
+        <div><h2 class="text-sm font-bold text-white uppercase tracking-wide">Industrial Goods Transport</h2><p class="text-xs text-stone-300 mt-0.5">Machinery, fasteners, yarn, steel parts &amp; manufacturing cargo</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="py-16 sm:py-24 bg-brand-ivory relative border-t border-brand-sand/60 overflow-hidden" id="about">
+  <div class="absolute -left-16 top-1/2 -translate-y-1/2 select-none pointer-events-none opacity-[0.04] text-[18vw] font-display font-bold text-brand-forest whitespace-nowrap" aria-hidden="true">BTS LOGISTICS</div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+      <div class="lg:col-span-6">
+        <div class="flex items-center gap-2 text-brand-goldDark text-xs font-bold tracking-widest uppercase mb-3"><span class="w-6 h-[2px] bg-brand-gold"></span><span>About The Company</span></div>
+        <h2 class="text-2xl sm:text-4xl font-display font-bold text-brand-charcoal tracking-tight leading-tight">ABOUT BATRA TRANSPORT SERVICES</h2>
+        <p class="text-brand-muted text-xs sm:text-sm mt-2 uppercase tracking-wider font-semibold">Base: 240, Industrial Area-A, Transport Nagar, Ludhiana, Punjab, India</p>
+        <div class="mt-7 space-y-4 text-brand-charcoalSoft text-sm leading-relaxed">
+          <div class="p-4 rounded-xl bg-brand-ivoryDark border-l-4 border-brand-gold border-y border-r border-brand-sand text-brand-charcoal font-medium">Built on 21+ years of family experience in the transport industry, Batra Transport Services brings practical knowledge to truck arrangements, cargo handling and transportation coordination.</div>
+          <p>Headquartered in the transportation hub of <strong class="text-brand-forest font-semibold">Transport Nagar, Ludhiana</strong>, Batra Transport Services (BTS) arranges goods transportation using its own trucks and a network of market/attached trucks, handling requirements for different types and sizes of goods across India.</p>
+          <p>As transport contractors and commission agents, we help businesses, manufacturers and trade suppliers match their cargo with suitable vehicle capacity. Whether you need a dedicated truck for a high-tonnage consignment or regular consolidated dispatches, our team coordinates vehicle placement and driver dispatch.</p>
+          <p class="text-brand-muted">We focus on clear route-based communication, dependable loading coordination and point-to-point dispatch.</p>
+        </div>
+        <div class="mt-8 pt-6 border-t border-brand-sand flex flex-wrap items-center gap-x-6 gap-y-4">
+          <div><span class="text-xs text-brand-muted uppercase block font-semibold">Proprietor</span><span class="text-brand-forest font-display font-bold text-base block">Harpreet Singh</span></div>
+          <div class="h-8 w-px bg-brand-sand hidden sm:block"></div>
+          <div><span class="text-xs text-brand-muted uppercase block font-semibold">Phone</span><a class="text-brand-charcoal font-display font-bold text-base hover:text-brand-goldDark transition-colors block whitespace-nowrap py-1" href="tel:+918288827818">+91 8288827818</a></div>
+          <div class="h-8 w-px bg-brand-sand hidden sm:block"></div>
+          <div><span class="text-xs text-brand-muted uppercase block font-semibold">Phone</span><a class="text-brand-charcoal font-display font-bold text-base hover:text-brand-goldDark transition-colors block whitespace-nowrap py-1" href="tel:+919888102715">+91 9888102715</a></div>
+        </div>
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <a class="inline-flex items-center gap-2 px-3.5 min-h-[44px] rounded-lg bg-brand-ivoryDark border border-brand-sand text-xs font-semibold text-brand-forest hover:border-brand-gold transition-colors max-w-full" href="mailto:batratransport1313@gmail.com">
+            <svg class="w-4 h-4 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+            <span class="break-all">batratransport1313@gmail.com</span>
+          </a>
+          <div class="inline-flex items-center gap-2 py-1.5 px-3 rounded-lg bg-brand-forest text-brand-goldLight"><span class="font-script text-xl text-brand-gold">Your Cargo, Our Commitment</span></div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="card-glass-light rounded-2xl p-4 sm:p-6 shadow-xl relative border border-brand-gold/30">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-brand-sand mb-4">
+            <div>
+              <h3 class="text-base font-display font-bold text-brand-forest uppercase tracking-wider">Official Business Reference</h3>
+              <p class="text-xs text-brand-muted mt-0.5">240, Industrial Area-A, Transport Nagar, Ludhiana, Punjab, India</p>
+            </div>
+            <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-brand-forest text-brand-goldLight border border-brand-gold/30 shrink-0">21+ Years Experience</span>
+          </div>
+          <div class="rounded-xl overflow-hidden border border-brand-sand bg-brand-ivoryDark shadow-md">
+            <picture>
+              <source srcset="assets/images/business-card.webp" type="image/webp"/>
+              <img src="assets/images/business-card.jpg" width="1536" height="1024" loading="lazy" decoding="async" class="block w-full h-auto object-contain" alt="Batra Transport Services visiting card. Front: BTS logo, Your Cargo Our Commitment, 21+ years of transport industry experience. Back: Harpreet Singh, Proprietor, phone numbers +91 8288827818 and +91 9888102715, email and Ludhiana address, with FTL, PTL and industrial goods services."/>
+            </picture>
+          </div>
+          <div class="mt-4 p-3.5 rounded-xl bg-brand-ivoryDark border border-brand-sand flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+            <div>
+              <p class="font-semibold text-brand-forest">Batra Transport Services · Ludhiana</p>
+              <p class="text-brand-muted mt-0.5">Harpreet Singh (Proprietor) · Full Truck Load, Part Load, Industrial Goods</p>
+            </div>
+            <a class="inline-flex items-center justify-center gap-1.5 px-4 min-h-[44px] rounded-lg bg-brand-forest text-brand-goldLight font-semibold hover:bg-brand-forestDeep transition-colors self-start sm:self-center shrink-0" href="#quote">
+              <span>Book Load</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+            </a>
+          </div>
+          <div class="mt-4 p-3 rounded-lg bg-white border border-brand-sand text-xs text-brand-muted leading-relaxed"><span class="font-semibold text-brand-forest">Nationwide freight connectivity:</span> arranging road transport that connects Ludhiana with manufacturing and trade hubs across India.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="py-16 sm:py-24 bg-brand-ivoryDark relative overflow-hidden border-t border-brand-sand" id="why-choose-us">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+      <div class="inline-flex items-center gap-2 text-brand-goldDark text-xs font-bold tracking-widest uppercase mb-2"><span>Practical Dispatch Standards</span></div>
+      <h2 class="text-4xl sm:text-5xl font-serif-callout italic font-bold text-brand-forest tracking-wide">Why Choose Us</h2>
+      <div class="h-0.5 w-24 bg-brand-gold mx-auto mt-3"></div>
+      <p class="text-sm text-brand-muted mt-3">Practical priorities: suitable vehicle matching, careful handling and clear dispatch coordination.</p>
+    </div>
+
+    <div class="relative max-w-5xl mx-auto lg:pb-10 lg:pt-6">
+      <div class="relative rounded-3xl overflow-hidden border border-brand-gold/30 shadow-2xl mx-auto max-w-3xl aspect-[4/3] sm:aspect-[16/10] lg:aspect-[16/9] photo-fallback">
+        <img data-fallback="hide" referrerpolicy="no-referrer" loading="lazy" alt="Cargo being loaded onto a freight vehicle with a forklift" class="absolute inset-0 w-full h-full object-cover brightness-95" width="1200" height="750" src="https://lh3.googleusercontent.com/aida/AEtjO1XmHr9STvlkL3Ett_P-WqmXkg0dxRmYeWBXZLRR0TWAW-TaA6XUB2WEjyaUs_oAaYZJWG7neYi_DDhBRyQS6fAOLmQgu3_QsJ9CxufPOwmecyr2fjCVIxbOebgO0SGmEnehbrY-gJKcfXMYGIgpsWQ9OFN_GWAuRNQj8RJGakjfRtJKaaO9crMnmVIR7WGYQ4oSOmVUPyFBSgQthXcrfNb6xDy6N7P8fFfxBwZeV6WGxxsX4UA7UZ9ddKo"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-forestDeep/85 via-transparent to-brand-forestDeep/20"></div>
+      </div>
+      <div class="relative lg:absolute lg:inset-x-0 lg:top-6 lg:bottom-10 lg:pointer-events-none">
+        <div class="mt-4 lg:mt-0 mx-auto max-w-3xl lg:max-w-none lg:absolute lg:left-1/2 lg:top-1/2 lg:-translate-x-1/2 lg:-translate-y-1/2 lg:w-[15rem]">
+          <div class="flex items-center justify-center gap-2 text-xs text-brand-ivory bg-brand-forest/90 backdrop-blur-md p-3 rounded-xl border border-brand-gold/30 text-center">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+            <span class="font-semibold">Cargo staging &amp; handover coordination</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:mt-0 lg:block">
+        <div class="card-glass-light p-5 rounded-2xl border border-brand-gold/30 shadow-xl lg:absolute lg:-top-6 lg:-left-8 lg:max-w-[18rem] lg:pointer-events-auto transition-transform hover:-translate-y-1">
+          <div class="w-8 h-8 rounded-lg bg-brand-forest text-brand-goldLight flex items-center justify-center font-bold text-sm mb-3" aria-hidden="true">01</div>
+          <h3 class="text-sm font-bold text-brand-forest uppercase tracking-wider">21+ Years of Industry Experience</h3>
+          <p class="text-xs text-brand-charcoalSoft mt-1.5 leading-relaxed">Our family’s transport-industry experience helps us understand different shipment requirements across trade and manufacturing routes.</p>
+        </div>
+        <div class="card-glass-light p-5 rounded-2xl border border-brand-gold/30 shadow-xl lg:absolute lg:-top-6 lg:-right-8 lg:max-w-[18rem] transition-transform hover:-translate-y-1">
+          <div class="w-8 h-8 rounded-lg bg-brand-forest text-brand-goldLight flex items-center justify-center font-bold text-sm mb-3" aria-hidden="true">02</div>
+          <h3 class="text-sm font-bold text-brand-forest uppercase tracking-wider">The Right Truck for Your Load</h3>
+          <p class="text-xs text-brand-charcoalSoft mt-1.5 leading-relaxed">We arrange suitable vehicles based on cargo type, weight, dimensions and transportation requirements.</p>
+        </div>
+        <div class="card-glass-light p-5 rounded-2xl border border-brand-gold/30 shadow-xl lg:absolute lg:-bottom-6 lg:-left-8 lg:max-w-[18rem] transition-transform hover:-translate-y-1">
+          <div class="w-8 h-8 rounded-lg bg-brand-forest text-brand-goldLight flex items-center justify-center font-bold text-sm mb-3" aria-hidden="true">03</div>
+          <h3 class="text-sm font-bold text-brand-forest uppercase tracking-wider">Hands-On Cargo Handling</h3>
+          <p class="text-xs text-brand-charcoalSoft mt-1.5 leading-relaxed">Loading and unloading is coordinated with attention to the nature of the goods and suitable handling arrangements.</p>
+        </div>
+        <div class="card-glass-light p-5 rounded-2xl border border-brand-gold/30 shadow-xl lg:absolute lg:-bottom-6 lg:-right-8 lg:max-w-[18rem] transition-transform hover:-translate-y-1">
+          <div class="w-8 h-8 rounded-lg bg-brand-forest text-brand-goldLight flex items-center justify-center font-bold text-sm mb-3" aria-hidden="true">04</div>
+          <h3 class="text-sm font-bold text-brand-forest uppercase tracking-wider">Responsible Driver Coordination</h3>
+          <p class="text-xs text-brand-charcoalSoft mt-1.5 leading-relaxed">We coordinate with truck operators and drivers, and expect responsible, sober driving practices throughout the journey.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INFO STRIP ============ -->
+<section class="py-12 sm:py-14 bg-brand-forest text-brand-ivory border-y border-brand-gold/20" aria-label="BTS at a glance">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center">
+      <div class="p-2 sm:p-3"><div class="text-2xl sm:text-4xl font-display font-bold text-brand-goldLight tracking-tight">21+ Years</div><div class="h-1 w-10 bg-brand-gold mx-auto my-2.5 rounded"></div><h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Family Experience</h3><p class="text-xs text-stone-300 mt-0.5">Practical transport industry foundation</p></div>
+      <div class="p-2 sm:p-3"><div class="text-2xl sm:text-4xl font-display font-bold text-brand-goldLight tracking-tight">Ludhiana</div><div class="h-1 w-10 bg-brand-gold mx-auto my-2.5 rounded"></div><h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Hub Base</h3><p class="text-xs text-stone-300 mt-0.5">240, Industrial Area-A, Transport Nagar</p></div>
+      <div class="p-2 sm:p-3"><div class="text-2xl sm:text-4xl font-display font-bold text-brand-goldLight tracking-tight">Pan-India</div><div class="h-1 w-10 bg-brand-gold mx-auto my-2.5 rounded"></div><h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Route Network</h3><p class="text-xs text-stone-300 mt-0.5">Connected road transport across India</p></div>
+      <div class="p-2 sm:p-3"><div class="text-2xl sm:text-4xl font-display font-bold text-brand-goldLight tracking-tight">3 Services</div><div class="h-1 w-10 bg-brand-gold mx-auto my-2.5 rounded"></div><h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-white">Core Offering</h3><p class="text-xs text-stone-300 mt-0.5">Full Truck Load, Part Load &amp; Industrial Freight</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="py-16 sm:py-24 bg-brand-ivory relative" id="services">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-6">
+      <div>
+        <div class="flex items-center gap-2 text-brand-goldDark text-xs font-bold tracking-widest uppercase mb-2"><span class="w-6 h-[2px] bg-brand-gold"></span><span>Road Transport Solutions</span></div>
+        <h2 class="text-2xl sm:text-4xl font-display font-bold text-brand-forest tracking-tight">Specialized Road Transport Services</h2>
+      </div>
+      <p class="text-sm text-brand-muted max-w-md">Matching transport arrangements to client shipment requirements for manufacturing firms, trade dealers and industrial units.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <article class="bg-white rounded-2xl p-6 sm:p-7 border border-brand-sand shadow-lg hover:border-brand-gold/60 transition-all flex flex-col justify-between lift-card">
+        <div>
+          <div class="w-14 h-14 rounded-xl bg-brand-forest text-brand-goldLight flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-8 h-8 stroke-current" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/><path d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a2 2 0 01-2 2H9m4-2a2 2 0 00-2 2m5-4h3l3 4.5V17a1 1 0 01-1 1h-1m-4-1a2 2 0 00-2 2" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+          </div>
+          <h3 class="text-xl font-display font-bold text-brand-forest mb-3">Full Truck Load (FTL)</h3>
+          <p class="text-xs sm:text-sm text-brand-muted leading-relaxed mb-6">Dedicated point-to-point transportation where the vehicle is arranged exclusively for your consignment. Suited to high-volume dispatches, bulk production runs and direct client drops.</p>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-brand-charcoalSoft mb-8 border-t border-brand-sand pt-4">
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Direct point-to-point vehicle allocation</span></li>
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Open-body, container and multi-axle vehicles, subject to availability</span></li>
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Coordinated directly from the Ludhiana hub</span></li>
+          </ul>
+        </div>
+        <a class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] rounded-xl bg-brand-forest hover:bg-brand-forestDeep text-brand-goldLight text-xs font-bold uppercase tracking-wider transition-colors shadow-sm" href="#quote" data-service="Full Truck Load (FTL)"><span>Inquire FTL Capacity</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></a>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 sm:p-7 border border-brand-sand shadow-lg hover:border-brand-gold/60 transition-all flex flex-col justify-between lift-card">
+        <div>
+          <div class="w-14 h-14 rounded-xl bg-brand-forest text-brand-goldLight flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-8 h-8 stroke-current" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+          </div>
+          <h3 class="text-xl font-display font-bold text-brand-forest mb-3">Part Load (PTL)</h3>
+          <p class="text-xs sm:text-sm text-brand-muted leading-relaxed mb-6">Shared freight transit for smaller commercial consignments. Book capacity in proportion to your shipment weight or volume without renting a full vehicle.</p>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-brand-charcoalSoft mb-8 border-t border-brand-sand pt-4">
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Consolidated cargo options for smaller loads</span></li>
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Dispatch scheduling from Transport Nagar</span></li>
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Suitable for repeating partial shipments</span></li>
+          </ul>
+        </div>
+        <a class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] rounded-xl bg-brand-forest hover:bg-brand-forestDeep text-brand-goldLight text-xs font-bold uppercase tracking-wider transition-colors shadow-sm" href="#quote" data-service="Part Load (PTL)"><span>Inquire Part Load</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></a>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 sm:p-7 border border-brand-sand shadow-lg hover:border-brand-gold/60 transition-all flex flex-col justify-between lift-card">
+        <div>
+          <div class="w-14 h-14 rounded-xl bg-brand-forest text-brand-goldLight flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-8 h-8 stroke-current" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg>
+          </div>
+          <h3 class="text-xl font-display font-bold text-brand-forest mb-3">Industrial Goods Transport</h3>
+          <p class="text-xs sm:text-sm text-brand-muted leading-relaxed mb-6">Transport arrangements for Ludhiana manufacturing sectors, including auto parts, bicycle components, engineering machinery, fasteners, textiles and fabricated steel products.</p>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-brand-charcoalSoft mb-8 border-t border-brand-sand pt-4">
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Vehicles arranged to suit machinery and palletised goods</span></li>
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Attention to load positioning and tie-downs</span></li>
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 text-brand-goldDark shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"/></svg><span>Drivers coordinated for your route and cargo</span></li>
+          </ul>
+        </div>
+        <a class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] rounded-xl bg-brand-forest hover:bg-brand-forestDeep text-brand-goldLight text-xs font-bold uppercase tracking-wider transition-colors shadow-sm" href="#quote" data-service="Industrial Goods Transport"><span>Arrange Industrial Freight</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="py-16 sm:py-20 bg-brand-ivoryDark border-t border-brand-sand" id="process">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-xl mx-auto mb-12 sm:mb-16">
+      <div class="inline-flex items-center gap-2 text-brand-goldDark text-xs font-bold tracking-widest uppercase mb-2"><span>Simple Logistics Workflow</span></div>
+      <h2 class="text-2xl sm:text-3xl font-display font-bold text-brand-forest tracking-tight">How BTS Moves Your Freight</h2>
+      <p class="text-xs sm:text-sm text-brand-muted mt-2">Clear, uncomplicated freight coordination from first enquiry to final destination.</p>
+    </div>
+    <ol class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 list-none p-0">
+      <li class="p-6 rounded-2xl bg-white border border-brand-sand shadow-sm hover:border-brand-gold transition-all lift-card">
+        <div class="flex items-center justify-between mb-4"><span class="text-3xl font-display font-bold text-brand-goldDark" aria-hidden="true">01</span><span class="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded bg-brand-ivoryDark text-brand-forest">Phase 1</span></div>
+        <h3 class="text-base font-bold text-brand-forest mb-2">Share Shipment Details</h3>
+        <p class="text-xs sm:text-sm text-brand-muted leading-relaxed">Send the pickup location, destination, cargo type, approximate weight, and whether you need dedicated FTL or consolidated PTL service.</p>
+      </li>
+      <li class="p-6 rounded-2xl bg-white border border-brand-sand shadow-sm hover:border-brand-gold transition-all lift-card">
+        <div class="flex items-center justify-between mb-4"><span class="text-3xl font-display font-bold text-brand-goldDark" aria-hidden="true">02</span><span class="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded bg-brand-ivoryDark text-brand-forest">Phase 2</span></div>
+        <h3 class="text-base font-bold text-brand-forest mb-2">Route &amp; Vehicle Coordination</h3>
+        <p class="text-xs sm:text-sm text-brand-muted leading-relaxed">Receive route terms from BTS. We coordinate suitable own or attached commercial vehicles according to consignment volume and date.</p>
+      </li>
+      <li class="p-6 rounded-2xl bg-white border border-brand-sand shadow-sm hover:border-brand-gold transition-all lift-card">
+        <div class="flex items-center justify-between mb-4"><span class="text-3xl font-display font-bold text-brand-goldDark" aria-hidden="true">03</span><span class="text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded bg-brand-ivoryDark text-brand-forest">Phase 3</span></div>
+        <h3 class="text-base font-bold text-brand-forest mb-2">Loading &amp; Transit</h3>
+        <p class="text-xs sm:text-sm text-brand-muted leading-relaxed">The truck is placed at your facility as agreed, loading is coordinated, and you can reach the BTS dispatch line for updates during transit.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ QUOTE + CONTACT ============ -->
+<section class="py-16 sm:py-24 bg-brand-forest text-brand-ivory relative overflow-hidden border-t border-brand-gold/20" id="quote">
+  <div class="absolute right-0 top-1/2 -translate-y-1/2 select-none pointer-events-none opacity-[0.03] text-[16vw] font-display font-bold text-white whitespace-nowrap" aria-hidden="true">LUDHIANA</div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+      <div class="lg:col-span-7">
+        <div class="mb-8">
+          <span class="text-brand-gold text-xs font-bold tracking-widest uppercase block mb-1">Inquire Freight Terms</span>
+          <h2 class="text-2xl sm:text-4xl font-display font-bold text-white tracking-tight">Request a Transport Quotation</h2>
+          <p class="text-sm text-stone-300 mt-2">Fill in your freight requirements. Submitting opens WhatsApp with your details already written, ready for you to send to our Ludhiana team.</p>
+        </div>
+        <form class="space-y-4" id="quoteForm" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-brand-goldLight mb-1.5" for="pickupLocation">Pickup Location</label>
+              <input class="field" id="pickupLocation" name="pickup" placeholder="e.g. Ludhiana, Punjab" required maxlength="120" autocomplete="off" type="text" aria-describedby="err-pickup"/>
+              <p class="field-error" id="err-pickup" role="alert"></p>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-brand-goldLight mb-1.5" for="deliveryLocation">Delivery Destination</label>
+              <input class="field" id="deliveryLocation" name="delivery" placeholder="e.g. Delhi, Ahmedabad, Mumbai" required maxlength="120" autocomplete="off" type="text" aria-describedby="err-delivery"/>
+              <p class="field-error" id="err-delivery" role="alert"></p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-brand-goldLight mb-1.5" for="senderName">Company / Your Name</label>
+              <input class="field" id="senderName" name="name" placeholder="e.g. Rajesh Kumar / ABC Industries" required maxlength="100" autocomplete="name" type="text" aria-describedby="err-name"/>
+              <p class="field-error" id="err-name" role="alert"></p>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-brand-goldLight mb-1.5" for="senderPhone">Your Contact Number</label>
+              <input class="field" id="senderPhone" name="phone" placeholder="10-digit mobile number" required inputmode="tel" autocomplete="tel" maxlength="20" type="tel" aria-describedby="err-phone"/>
+              <p class="field-error" id="err-phone" role="alert"></p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-brand-goldLight mb-1.5" for="serviceType">Transport Service Required</label>
+              <select class="field" id="serviceType" name="service">
+                <option value="Full Truck Load (FTL)">Full Truck Load (FTL)</option>
+                <option value="Part Load (PTL)">Part Load (PTL)</option>
+                <option value="Industrial Goods Transport">Industrial Goods Transport</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-brand-goldLight mb-1.5" for="cargoDetails">Approx Weight &amp; Cargo Type</label>
+              <input class="field" id="cargoDetails" name="cargo" placeholder="e.g. 12 tons steel / 3 pallets yarn" maxlength="160" autocomplete="off" type="text"/>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-brand-goldLight mb-1.5" for="messageText">Additional Message (Optional)</label>
+            <textarea class="field" id="messageText" name="notes" placeholder="Loading date, truck body preference (open/container), delivery timeline…" rows="3" maxlength="500"></textarea>
+          </div>
+          <fieldset class="pt-2">
+            <legend class="block text-xs font-semibold uppercase tracking-wider text-brand-goldLight mb-2">Send WhatsApp inquiry to</legend>
+            <div class="flex flex-wrap gap-3 text-sm text-stone-200">
+              <label class="flex items-center gap-2.5 cursor-pointer bg-brand-forestDeep px-4 min-h-[48px] rounded-lg border border-brand-gold/30 hover:border-brand-gold">
+                <input checked class="w-5 h-5 text-brand-gold focus:ring-brand-gold focus:ring-offset-0 bg-brand-forest border-brand-gold/50" name="dispatchPhone" type="radio" value="918288827818"/>
+                <span class="whitespace-nowrap">+91 8288827818</span>
+              </label>
+              <label class="flex items-center gap-2.5 cursor-pointer bg-brand-forestDeep px-4 min-h-[48px] rounded-lg border border-brand-gold/30 hover:border-brand-gold">
+                <input class="w-5 h-5 text-brand-gold focus:ring-brand-gold focus:ring-offset-0 bg-brand-forest border-brand-gold/50" name="dispatchPhone" type="radio" value="919888102715"/>
+                <span class="whitespace-nowrap">+91 9888102715</span>
+              </label>
+            </div>
+          </fieldset>
+          <div class="pt-3 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4">
+            <button class="inline-flex items-center justify-center gap-2 px-8 min-h-[52px] rounded-xl bg-gradient-to-r from-brand-goldDark to-brand-gold hover:from-brand-gold hover:to-brand-goldLight text-brand-forestDeep font-bold text-sm uppercase tracking-wider transition-all duration-200 shadow-xl gold-glow whitespace-nowrap" type="submit">
+              <span>Send via WhatsApp</span>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg>
+            </button>
+            <button class="inline-flex items-center justify-center gap-2 px-6 min-h-[52px] rounded-xl border border-brand-gold/40 text-brand-goldLight hover:bg-white/5 hover:border-brand-gold font-bold text-sm uppercase tracking-wider transition-all duration-200 whitespace-nowrap" type="reset" id="clearFormBtn">
+              <span>Clear Form</span>
+            </button>
+            <p class="text-xs text-stone-300 max-w-xs leading-normal">Your details are not stored on this website. They go only into the WhatsApp message you choose to send.</p>
+          </div>
+          <div id="formStatus" class="text-sm text-brand-goldLight" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="lg:col-span-5" id="contact">
+        <div class="card-glass-dark rounded-2xl p-5 sm:p-8 border border-brand-gold/30 shadow-2xl">
+          <div class="flex items-center gap-3 pb-6 border-b border-brand-gold/20">
+            <div class="w-10 h-10 rounded-lg bg-brand-gold/20 border border-brand-gold/40 flex items-center justify-center text-brand-gold font-display font-bold text-sm shrink-0">BTS</div>
+            <div><h3 class="text-xl font-display font-bold text-white tracking-tight">Official BTS Contacts</h3><p class="text-xs text-brand-goldLight">Batra Transport Services · Ludhiana</p></div>
+          </div>
+          <div class="mt-6 space-y-5">
+            <div class="flex items-start gap-3.5">
+              <div class="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center text-brand-gold shrink-0 mt-0.5 border border-brand-gold/20"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></div>
+              <div>
+                <span class="text-xs uppercase font-semibold text-brand-goldLight block">Office Address</span>
+                <a class="text-sm font-medium text-white hover:text-brand-gold mt-0.5 block" href="https://maps.google.com/?q=240+Industrial+Area+A+Transport+Nagar+Ludhiana+Punjab" target="_blank" rel="noopener noreferrer">240, Industrial Area-A, Transport Nagar, Ludhiana, Punjab, India</a>
+                <a class="inline-flex items-center gap-1 text-xs text-brand-gold hover:underline mt-1 font-semibold py-1" href="https://maps.google.com/?q=240+Industrial+Area+A+Transport+Nagar+Ludhiana+Punjab" target="_blank" rel="noopener noreferrer"><span>Open in Google Maps</span><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <div class="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center text-brand-gold shrink-0 mt-0.5 border border-brand-gold/20"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg></div>
+              <div>
+                <span class="text-xs uppercase font-semibold text-brand-goldLight block">Contact Numbers</span>
+                <div class="flex flex-col gap-1 mt-1">
+                  <a class="text-sm font-display font-bold text-white hover:text-brand-gold transition-colors whitespace-nowrap py-1" href="tel:+918288827818">+91 8288827818</a>
+                  <a class="text-sm font-display font-bold text-white hover:text-brand-gold transition-colors whitespace-nowrap py-1" href="tel:+919888102715">+91 9888102715</a>
+                </div>
+                <span class="text-[11px] text-stone-300 block mt-1">Proprietor: Harpreet Singh</span>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <div class="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center text-brand-gold shrink-0 mt-0.5 border border-brand-gold/20"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg></div>
+              <div class="min-w-0">
+                <span class="text-xs uppercase font-semibold text-brand-goldLight block">Business Email</span>
+                <a class="text-sm font-semibold text-white hover:text-brand-gold transition-colors mt-0.5 inline-block break-all py-1" href="mailto:batratransport1313@gmail.com">batratransport1313@gmail.com</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500/15 flex items-center justify-center text-emerald-300 shrink-0 mt-0.5 border border-emerald-500/30"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg></div>
+              <div>
+                <span class="text-xs uppercase font-semibold text-brand-goldLight block">WhatsApp</span>
+                <div class="flex flex-wrap gap-2 mt-1.5">
+                  <a class="inline-flex items-center min-h-[44px] text-xs px-3 rounded-lg bg-white/5 hover:bg-emerald-500/20 text-stone-200 hover:text-emerald-300 border border-brand-gold/20 transition-colors whitespace-nowrap" href="https://wa.me/918288827818?text=Hello%20Batra%20Transport%20Services%2C%20I%20need%20freight%20details." rel="noopener noreferrer" target="_blank">Chat +91 8288827818</a>
+                  <a class="inline-flex items-center min-h-[44px] text-xs px-3 rounded-lg bg-white/5 hover:bg-emerald-500/20 text-stone-200 hover:text-emerald-300 border border-brand-gold/20 transition-colors whitespace-nowrap" href="https://wa.me/919888102715?text=Hello%20Batra%20Transport%20Services%2C%20I%20need%20freight%20details." rel="noopener noreferrer" target="_blank">Chat +91 9888102715</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-8 p-4 rounded-xl bg-brand-forestDeep border border-brand-gold/20 text-xs text-stone-300">
+            <span class="text-brand-gold font-semibold block mb-0.5">Need a truck in Ludhiana?</span>
+            For truck arrangements or route enquiries, call or WhatsApp our Ludhiana numbers directly.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ MARQUEE (preserved) ============ -->
+<section aria-label="Company commitment" class="py-5 bg-brand-forestDeep border-y border-brand-gold/30 overflow-hidden relative">
+  <div class="marquee-track whitespace-nowrap">
+    <div class="marquee-set text-brand-gold font-script text-3xl sm:text-4xl">
+      <span>Your Cargo, Our Commitment</span>
+      <span class="text-xs uppercase tracking-widest font-sans font-semibold text-brand-goldLight px-3 py-1 rounded-full border border-brand-gold/40">21+ Years Experience</span>
+      <span>Your Cargo, Our Commitment</span>
+      <span class="text-stone-500 text-lg" aria-hidden="true">✦</span>
+      <span>Your Cargo, Our Commitment</span>
+      <span class="text-xs uppercase tracking-widest font-sans font-semibold text-brand-goldLight px-3 py-1 rounded-full border border-brand-gold/40">BTS Ludhiana</span>
+    </div>
+    <div class="marquee-set text-brand-gold font-script text-3xl sm:text-4xl" aria-hidden="true">
+      <span>Your Cargo, Our Commitment</span>
+      <span class="text-xs uppercase tracking-widest font-sans font-semibold text-brand-goldLight px-3 py-1 rounded-full border border-brand-gold/40">21+ Years Experience</span>
+      <span>Your Cargo, Our Commitment</span>
+      <span class="text-stone-500 text-lg">✦</span>
+      <span>Your Cargo, Our Commitment</span>
+      <span class="text-xs uppercase tracking-widest font-sans font-semibold text-brand-goldLight px-3 py-1 rounded-full border border-brand-gold/40">BTS Ludhiana</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-brand-forestDeep text-xs text-stone-400 py-12 border-t border-brand-gold/15">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-[1.2fr_1fr_1fr] gap-8 pb-8 border-b border-brand-gold/20">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-brand-forestLight border border-brand-gold/40 flex items-center justify-center font-display font-bold text-brand-gold text-sm shrink-0">BTS</div>
+        <div><span class="text-white font-display font-bold text-sm tracking-tight block">BATRA TRANSPORT SERVICES</span><span class="text-[11px] text-stone-300 block">240, Industrial Area-A, Transport Nagar, Ludhiana, Punjab, India</span></div>
+      </div>
+      <nav aria-label="Footer" class="flex flex-wrap content-start gap-x-6 gap-y-1 font-medium text-stone-300">
+        <a class="py-2 hover:text-brand-gold transition-colors" href="#hero">Home</a>
+        <a class="py-2 hover:text-brand-gold transition-colors" href="#about">About BTS</a>
+        <a class="py-2 hover:text-brand-gold transition-colors" href="#why-choose-us">Why Choose Us</a>
+        <a class="py-2 hover:text-brand-gold transition-colors" href="#services">Services</a>
+        <a class="py-2 hover:text-brand-gold transition-colors" href="#quote">Get Quote</a>
+        <a class="py-2 hover:text-brand-gold transition-colors" href="#contact">Contact</a>
+      </nav>
+      <div class="text-xs font-semibold text-stone-200 md:col-span-2 xl:col-span-1">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <a class="whitespace-nowrap text-sm text-[#d4cdb4] hover:text-brand-gold transition py-1" href="tel:+918288827818">+91 8288827818</a>
+          <span class="text-[#4a5e50]" aria-hidden="true">•</span>
+          <a class="whitespace-nowrap text-sm text-[#d4cdb4] hover:text-brand-gold transition py-1" href="tel:+919888102715">+91 9888102715</a>
+        </div>
+        <a class="block mt-1 py-1 text-brand-goldLight hover:text-brand-gold transition-colors break-all" href="mailto:batratransport1313@gmail.com">batratransport1313@gmail.com</a>
+      </div>
+    </div>
+    <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-center">
+      <p>© <span id="year">2026</span> Batra Transport Services (BTS). All rights reserved.</p>
+      <p class="text-brand-gold font-script text-xl">Your Cargo, Our Commitment</p>
+      <p class="text-stone-400">Proprietor: Harpreet Singh · Ludhiana, Punjab</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

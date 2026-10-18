@@ -1,0 +1,15 @@
+{
+  "name": "bts-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Batra Transport Services (BTS) website - static, no backend",
+  "scripts": {
+    "start": "npx --yes serve -l 8080 .",
+    "build:css": "tailwindcss -c tailwind.config.js -i src/input.css -o css/styles.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i src/input.css -o css/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.10",
+    "tailwindcss": "3.4.17"
+  }
+}
